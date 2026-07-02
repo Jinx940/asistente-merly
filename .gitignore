@@ -1,0 +1,11 @@
+.env
+.env*
+!.env.example
+.vercel
+.venv/
+__pycache__/
+supabase/.temp/
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,2 @@
+# Solo se usa una vez para copiar el historial del SQL Server local a Supabase.
+pyodbc>=5,<6

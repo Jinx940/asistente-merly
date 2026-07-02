@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.venv
+__pycache__
+*.pyc
+*.log
+database
+Imagenes
+Imagenes2
+Documentacion_Asistente_Merly.docx
+iniciar_merly.bat
+scripts
+requirements-migration.txt
